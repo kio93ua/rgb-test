@@ -1,0 +1,119 @@
+
+.rgb-cta {
+  background: #eef7f1;
+  padding: 24px;
+  border-radius: 14px;
+  max-width: 480px
+}
+
+.rgb-cta .rgb-field {
+  margin-bottom: 14px
+}
+
+
+
+
+.wpcf7 .wpcf7-response-output {
+  display: none !important
+}
+
+
+
+
+#rgb-thanks-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 999999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity .2s ease, visibility .2s ease;
+}
+
+#rgb-thanks-modal.is-open {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+
+#rgb-thanks-modal .rgb-modal__backdrop {
+  position: absolute;
+  inset: 0;
+  background: #EBF5EF;
+}
+
+#rgb-thanks-modal .rgb-modal__dialog {
+  position: relative;
+  width: min(90vw, 520px);
+  background: #fff;
+  border-radius: 16px;
+  padding: 28px 32px;
+  text-align: center;
+  box-shadow: 0 24px 64px rgba(0, 0, 0, .12);
+  transform: scale(.96);
+  transition: transform .2s ease;
+}
+
+#rgb-thanks-modal.is-open .rgb-modal__dialog {
+  transform: scale(1);
+}
+
+#rgb-thanks-modal .rgb-modal__close {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: none;
+  border: 0;
+  font-size: 22px;
+  cursor: pointer;
+  line-height: 1;
+}
+
+
+html.rgb-modal-open,
+body.rgb-modal-open {
+  overflow: hidden;
+}
+
+.rgb-modal-open .rgb-hero__right .rgb-form-card,
+.rgb-modal-open .rgb-cta,
+.rgb-modal-open .rgb-hero__left {
+  opacity: 0 !important;
+  visibility: hidden !important;
+  pointer-events: none !important;
+}
+
+.rgb-modal__close-text {
+  position: absolute;
+  top: 16px;
+  right: 38px;
+  background: none;
+  border: 0;
+  padding: 0;
+  font: 400 12px/1 Inter, system-ui, -apple-system, "Segoe UI", Roboto, Arial, "Noto Sans", "Helvetica Neue", sans-serif;
+  color: #9AA3AF;
+  cursor: pointer;
+}
+
+.rgb-modal__close-text:hover {
+  text-decoration: underline;
+}
+
+.rgb-modal__close {
+  position: absolute;
+  top: 8px;
+  right: 12px;
+  width: 24px;
+  height: 24px;
+  background: #fff;
+  border: 0;
+  border-radius: 4px;
+  font-size: 16px;
+  line-height: 24px;
+  cursor: pointer;
+  color: #6B7280;
+}
+
